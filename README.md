@@ -2,7 +2,7 @@
 
 I'm a developer based in Ankara, Türkiye. I build tools for studying, working with video, and comparing AI agents. I also contribute to the software I use on my Mac.
 
-[Email me](mailto:alpxylene@gmail.com) · [My projects](#selected-projects) · [All public pull requests](https://github.com/search?q=is%3Apr+author%3Ametaxylen+is%3Apublic&type=pullrequests)
+[Email me](mailto:alpxylene@gmail.com) · [All public pull requests](https://github.com/search?q=is%3Apr+author%3Ametaxylen+is%3Apublic&type=pullrequests)
 
 ## Open source contributions
 
@@ -17,14 +17,3 @@ Added an optional 120 fps target for playback and animations. Tested frame pacin
 
 **[gflow-cli](https://github.com/ffroliva/gflow-cli/pull/1991)**  [![gflow-cli PR #1991](https://img.shields.io/github/pulls/detail/state/ffroliva/gflow-cli/1991?style=flat-square&label=%231991)](https://github.com/ffroliva/gflow-cli/pull/1991)<br>
 Added a choice of 1K or 2K output for Nano Banana 3 through the CLI and MCP.
-
-## Selected projects
-
-**[Lectern](https://github.com/metaxylen/lectern)** · TypeScript<br>
-My lectures switch between English and Turkish. I built Lectern to turn recordings into timestamped notes, bilingual glossaries, and flashcards using Whisper and Ollama on my own machine.
-
-**[AgentArena](https://github.com/metaxylen/AgentArena)** · Python<br>
-Give four AI agents the same task and watch them race. A live leaderboard tracks time, token usage, and cost as each agent works.
-
-**[video-intel](https://github.com/metaxylen/video-intel)** · Python<br>
-A transcript misses the code on a slide or the text in a demo. This tool pairs timestamped speech with frames from scene changes so you can check both.
