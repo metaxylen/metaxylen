@@ -1,6 +1,6 @@
 # Hi, I'm Alp.
 
-I'm a developer based in Ankara, Türkiye. I build tools for studying, working with video, and comparing AI agents. I also contribute to the software I use on my Mac.
+I run a swarm of AI agents. They write code, review each other's work, ship web apps, edit videos, build 3D scenes and push fixes to open-source projects I use. I take the credit.
 
 [Email me](mailto:alpxylene@gmail.com) · [All public pull requests](https://github.com/search?q=is%3Apr+author%3Ametaxylen+is%3Apublic&type=pullrequests)
 
